@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flappy Fight — Privacy Policy / Gizlilik Politikası</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; max-width: 820px; margin: 32px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.55; }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { margin-top: 1.6em; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  h3 { margin-top: 1.2em; }
+  .meta { color: #555; font-size: 0.95em; margin-bottom: 1.5em; }
+  .lang-switch { margin: 0 0 24px; }
+  .lang-switch a { text-decoration: none; padding: 6px 14px; border: 1px solid #888; border-radius: 4px; margin-right: 6px; color: #1a1a1a; }
+  ul { padding-left: 1.4em; }
+  li { margin-bottom: 0.3em; }
+  code { background: #f2f2f2; padding: 1px 5px; border-radius: 3px; font-size: 0.92em; }
+  hr.split { border: 0; border-top: 2px solid #1a1a1a; margin: 60px 0; }
+</style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <a href="#en">English</a>
+  <a href="#tr">Türkçe</a>
+</div>
+
+<!-- ===================== ENGLISH ===================== -->
+<section id="en">
+<h1>Privacy Policy — Flappy Fight</h1>
+<p class="meta">
+  <strong>Developer:</strong> ikikisilikordu<br>
+  <strong>Contact:</strong> <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a><br>
+  <strong>Effective date:</strong> 27 May 2026<br>
+  <strong>Last updated:</strong> 27 May 2026
+</p>
+
+<p>This Privacy Policy describes how <strong>ikikisilikordu</strong> ("we", "us") collects, uses, and shares information when you use the mobile game <strong>Flappy Fight</strong> (the "Game"). By installing or using the Game, you agree to the practices described in this policy.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>1.1 Information stored only on your device</h3>
+<p>The Game stores the following data locally on your device using Android's <code>SharedPreferences</code> / Unity <code>PlayerPrefs</code>. This data is <strong>not transmitted to us</strong>:</p>
+<ul>
+  <li>Game progress, in-game coin balance, unlocked characters and upgrades</li>
+  <li>Audio, language and gameplay settings</li>
+  <li>High scores and achievements</li>
+  <li>A randomly generated anonymous identifier (UUID) used to associate your local data and your leaderboard entry</li>
+  <li>The display name you choose for the leaderboard (only if you set one)</li>
+  <li>A saved in-progress game session (so you can resume)</li>
+</ul>
+
+<h3>1.2 Information we collect through our online leaderboard</h3>
+<p>If you submit a score, the following information is sent to our cloud backend (Google Firebase Realtime Database):</p>
+<ul>
+  <li>The anonymous UUID generated on your device (12 random characters)</li>
+  <li>The display name you chose (if any). You are responsible for not including personal information in your display name.</li>
+  <li>Your score, the selected difficulty level, and a timestamp</li>
+</ul>
+<p>This data is necessary to operate the global leaderboard feature. We do not link this UUID to any other identifier and we do not collect your email, phone number, real name, or account information.</p>
+
+<h3>1.3 Anonymous gameplay statistics</h3>
+<p>At the end of each run, the Game sends anonymous, aggregated counters to our Firebase backend to help us balance the Game. These are <strong>aggregate increments only</strong>; no per-user record is created. The counters include: total runs played, wooden obstacles passed, bosses defeated, damage taken, attack-hit frequency by attack type, and which in-game upgrade combinations were used. This data cannot be tied back to you or your device.</p>
+
+<h3>1.4 Information collected by third-party SDKs</h3>
+<p>The Game uses the following third-party services. These services may collect information directly from your device under their own privacy policies:</p>
+<ul>
+  <li>
+    <strong>Google AdMob</strong> — used to show optional rewarded video advertisements. AdMob may collect your Android Advertising ID (AAID), IP address, device information, coarse location derived from IP, and ad interaction data.<br>
+    Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a><br>
+    Ad personalization controls: <a href="https://adssettings.google.com">https://adssettings.google.com</a>
+  </li>
+  <li>
+    <strong>Google Play Billing / Unity In-App Purchasing</strong> — used to process optional coin-pack purchases. Payment information is handled by Google Play; we receive only a purchase token and product ID. We do not see or store your credit card or payment details.<br>
+    Google Play policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+  </li>
+  <li>
+    <strong>Unity Gaming Services</strong> — initialized to enable in-app purchasing. May collect device and installation information per Unity's policy.<br>
+    Unity's policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>
+  </li>
+  <li>
+    <strong>Google Firebase</strong> (Realtime Database) — used to host the leaderboard and aggregate statistics described above. Firebase may log standard request metadata such as IP address.<br>
+    Firebase policy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>
+  </li>
+</ul>
+
+<h2>2. Permissions</h2>
+<p>The Game requests the following Android permissions:</p>
+<ul>
+  <li><code>INTERNET</code> — required for ads, in-app purchases, and the leaderboard.</li>
+  <li><code>com.google.android.gms.permission.AD_ID</code> — automatically declared by the Google AdMob SDK to access the Android Advertising ID for advertising purposes.</li>
+</ul>
+<p>The Game does <strong>not</strong> request access to your location, camera, microphone, contacts, calendar, photos, files, or any sensitive permission.</p>
+
+<h2>3. How We Use the Information</h2>
+<ul>
+  <li>To operate the Game and provide its features (saving progress locally, resuming runs).</li>
+  <li>To run the optional online leaderboard.</li>
+  <li>To improve balance and difficulty using anonymous, aggregated counters.</li>
+  <li>To show advertisements through Google AdMob.</li>
+  <li>To process in-app purchases through Google Play.</li>
+</ul>
+<p>We do not sell your personal information. We do not use the information collected for cross-app behavioral profiling of our own.</p>
+
+<h2>4. Legal Basis (EU/UK users)</h2>
+<p>Where the GDPR or UK GDPR applies, our legal bases are: (i) <em>contract</em> — to provide the Game and the leaderboard you request; (ii) <em>legitimate interests</em> — to keep the Game working, safe and balanced; (iii) <em>consent</em> — for personalized advertising, requested via the AdMob consent screen where required.</p>
+
+<h2>5. Data Retention</h2>
+<ul>
+  <li>Local data remains on your device until you uninstall the Game or clear the app's data.</li>
+  <li>Leaderboard entries (anonymous UUID, display name, score) are retained while the leaderboard service is active. You may request deletion of your leaderboard entry at any time by emailing us (see Section 8).</li>
+  <li>Aggregate statistics contain no per-user data and are retained indefinitely.</li>
+  <li>Third-party services retain data according to their own policies.</li>
+</ul>
+
+<h2>6. Children's Privacy</h2>
+<p>The Game is not specifically directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information (for example, by entering a real name in the leaderboard), please contact us at <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a> and we will delete it.</p>
+
+<h2>7. Your Rights</h2>
+<p>Depending on your country, you may have rights to access, correct, delete, or restrict processing of your personal information, and to object to processing or withdraw consent. To exercise these rights, contact us using the email below. Because your in-game data is identified only by an anonymous UUID stored on your device, please include that UUID (visible inside the Game's settings) in your request so we can locate your data.</p>
+<p>You may opt out of personalized ads by resetting or disabling your Android Advertising ID in your device settings.</p>
+
+<h2>8. Contact</h2>
+<p>For any privacy questions or requests, please contact:</p>
+<p>
+  <strong>ikikisilikordu</strong><br>
+  Email: <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a>
+</p>
+
+<h2>9. Changes to this Policy</h2>
+<p>We may update this Privacy Policy from time to time. Changes will be posted at the same URL with an updated "Last updated" date. Material changes will be highlighted in the Game or on the Game's store page.</p>
+</section>
+
+<hr class="split">
+
+<!-- ===================== TÜRKÇE ===================== -->
+<section id="tr" lang="tr">
+<h1>Gizlilik Politikası — Flappy Fight</h1>
+<p class="meta">
+  <strong>Geliştirici:</strong> ikikisilikordu<br>
+  <strong>İletişim:</strong> <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a><br>
+  <strong>Yürürlük tarihi:</strong> 27 Mayıs 2026<br>
+  <strong>Son güncelleme:</strong> 27 Mayıs 2026
+</p>
+
+<p>Bu Gizlilik Politikası, <strong>ikikisilikordu</strong> ("biz") tarafından geliştirilen <strong>Flappy Fight</strong> mobil oyununu ("Oyun") kullandığınızda hangi bilgilerin toplandığını, nasıl kullanıldığını ve kimlerle paylaşıldığını açıklar. Oyunu yükleyerek veya kullanarak burada açıklanan uygulamaları kabul etmiş olursunuz.</p>
+
+<h2>1. Toplanan Bilgiler</h2>
+
+<h3>1.1 Yalnızca cihazınızda saklanan bilgiler</h3>
+<p>Oyun, aşağıdaki verileri Android'in <code>SharedPreferences</code> / Unity <code>PlayerPrefs</code> mekanizmasıyla yalnızca cihazınızda saklar. Bu veriler <strong>bize gönderilmez</strong>:</p>
+<ul>
+  <li>Oyun ilerlemesi, oyun içi altın bakiyesi, açılan karakterler ve geliştirmeler</li>
+  <li>Ses, dil ve oynanış ayarları</li>
+  <li>En yüksek skorlar ve başarımlar</li>
+  <li>Yerel verinizi ve skor tablosu kaydınızı birbirine bağlamak için rastgele üretilen anonim bir tanımlayıcı (UUID)</li>
+  <li>Skor tablosu için seçtiğiniz görünen ad (ayarladıysanız)</li>
+  <li>Devam edebilmeniz için kaydedilen yarım kalmış oyun durumu</li>
+</ul>
+
+<h3>1.2 Çevrimiçi skor tablosu aracılığıyla toplanan bilgiler</h3>
+<p>Bir skor gönderdiğinizde aşağıdaki bilgiler bulut sunucumuza (Google Firebase Realtime Database) iletilir:</p>
+<ul>
+  <li>Cihazınızda üretilmiş anonim UUID (12 karakter)</li>
+  <li>Seçtiğiniz görünen ad (varsa). Görünen adınıza kişisel bilgi yazmamak sizin sorumluluğunuzdadır.</li>
+  <li>Skorunuz, seçtiğiniz zorluk seviyesi ve zaman damgası</li>
+</ul>
+<p>Bu veriler küresel skor tablosu özelliği için gereklidir. Bu UUID'yi başka herhangi bir tanımlayıcıyla ilişkilendirmiyoruz; e-posta, telefon, gerçek ad veya hesap bilgisi toplamıyoruz.</p>
+
+<h3>1.3 Anonim oynanış istatistikleri</h3>
+<p>Her oyun sonunda Oyun, dengeleme amacıyla Firebase sunucumuza anonim, toplulaştırılmış sayaçlar gönderir. Bunlar <strong>yalnızca toplam artış değerleridir</strong>; kullanıcı başına kayıt oluşturulmaz. Sayaçlar şunları içerir: toplam oynama sayısı, geçilen engel sayısı, yenilen boss sayısı, alınan hasar, saldırı türlerine göre isabet sıklığı, hangi geliştirme kombinasyonlarının kullanıldığı. Bu veriler sizinle veya cihazınızla ilişkilendirilemez.</p>
+
+<h3>1.4 Üçüncü taraf SDK'lar tarafından toplanan bilgiler</h3>
+<p>Oyun aşağıdaki üçüncü taraf hizmetleri kullanır. Bu hizmetler kendi gizlilik politikaları çerçevesinde cihazınızdan doğrudan veri toplayabilir:</p>
+<ul>
+  <li>
+    <strong>Google AdMob</strong> — isteğe bağlı ödüllü video reklamları göstermek için kullanılır. AdMob; Android Reklam Kimliğinizi (AAID), IP adresinizi, cihaz bilgilerinizi, IP'den türetilen yaklaşık konumu ve reklam etkileşim verilerini toplayabilir.<br>
+    Google politikası: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a><br>
+    Reklam kişiselleştirme ayarları: <a href="https://adssettings.google.com">https://adssettings.google.com</a>
+  </li>
+  <li>
+    <strong>Google Play Billing / Unity In-App Purchasing</strong> — isteğe bağlı altın paketi satın alımlarını işlemek için kullanılır. Ödeme bilgileri Google Play tarafından işlenir; biz yalnızca bir satın alma tokenı ve ürün kimliği alırız. Kredi kartı veya ödeme bilginizi görmüyor ve saklamıyoruz.<br>
+    Google Play politikası: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
+  </li>
+  <li>
+    <strong>Unity Gaming Services</strong> — uygulama içi satın almayı etkinleştirmek için başlatılır. Unity'nin politikasına göre cihaz ve kurulum bilgisi toplayabilir.<br>
+    Unity politikası: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a>
+  </li>
+  <li>
+    <strong>Google Firebase</strong> (Realtime Database) — yukarıda açıklanan skor tablosu ve toplulaştırılmış istatistikleri barındırmak için kullanılır. Firebase, IP adresi gibi standart istek üst verilerini günlüklere alabilir.<br>
+    Firebase politikası: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>
+  </li>
+</ul>
+
+<h2>2. İzinler</h2>
+<p>Oyun aşağıdaki Android izinlerini ister:</p>
+<ul>
+  <li><code>INTERNET</code> — reklamlar, uygulama içi satın almalar ve skor tablosu için gereklidir.</li>
+  <li><code>com.google.android.gms.permission.AD_ID</code> — Google AdMob SDK'sı tarafından, reklam amaçlı olarak Android Reklam Kimliği'ne erişmek için otomatik olarak tanımlanır.</li>
+</ul>
+<p>Oyun; konum, kamera, mikrofon, rehber, takvim, fotoğraf, dosya veya başka hassas izinlere <strong>erişim istemez</strong>.</p>
+
+<h2>3. Bilgileri Nasıl Kullanıyoruz</h2>
+<ul>
+  <li>Oyunu işletmek ve özelliklerini sunmak (yerel kayıt, oturuma devam etme).</li>
+  <li>İsteğe bağlı çevrimiçi skor tablosunu çalıştırmak.</li>
+  <li>Anonim, toplulaştırılmış sayaçlarla dengeyi ve zorluğu iyileştirmek.</li>
+  <li>Google AdMob aracılığıyla reklam göstermek.</li>
+  <li>Google Play aracılığıyla uygulama içi satın almaları gerçekleştirmek.</li>
+</ul>
+<p>Kişisel bilgilerinizi satmıyoruz. Topladığımız bilgileri kendi tarafımızda uygulamalar arası davranışsal profil oluşturmak için kullanmıyoruz.</p>
+
+<h2>4. Hukuki Dayanak (AB/Birleşik Krallık kullanıcıları)</h2>
+<p>GDPR veya UK GDPR'ın uygulandığı durumlarda hukuki dayanaklarımız şunlardır: (i) <em>sözleşme</em> — Oyunu ve talep ettiğiniz skor tablosunu sunmak; (ii) <em>meşru menfaat</em> — Oyunu çalışır, güvenli ve dengeli tutmak; (iii) <em>açık rıza</em> — kişiselleştirilmiş reklamlar için, gerekli olduğunda AdMob onay ekranı üzerinden istenir.</p>
+
+<h2>5. Verilerin Saklanması</h2>
+<ul>
+  <li>Yerel veriler, Oyunu kaldırana veya uygulamanın verilerini temizleyene kadar cihazınızda kalır.</li>
+  <li>Skor tablosu kayıtları (anonim UUID, görünen ad, skor) skor tablosu hizmeti aktif olduğu sürece saklanır. Aşağıdaki adresten istediğiniz zaman silinmesini talep edebilirsiniz (Bölüm 8).</li>
+  <li>Toplulaştırılmış istatistikler kullanıcı verisi içermez ve süresiz saklanır.</li>
+  <li>Üçüncü taraf hizmetler, verileri kendi politikalarına göre saklar.</li>
+</ul>
+
+<h2>6. Çocukların Gizliliği</h2>
+<p>Oyun, 13 yaş altı çocuklara özel olarak yönlendirilmemiştir. 13 yaş altı çocuklardan bilerek kişisel bilgi toplamayız. 13 yaşından küçük bir çocuğun bize kişisel bilgi sağladığını düşünüyorsanız (örn. skor tablosuna gerçek ad yazmışsa) lütfen <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a> adresinden iletişime geçin; veriyi sileceğiz.</p>
+
+<h2>7. Haklarınız</h2>
+<p>Bulunduğunuz ülkeye bağlı olarak kişisel bilgilerinize erişme, düzeltme, silme veya işlemeyi kısıtlama, işlemeye itiraz etme veya rızanızı geri çekme haklarınız bulunabilir. Bu hakları kullanmak için aşağıdaki e-postadan iletişime geçin. Oyun içi verileriniz yalnızca cihazınızda saklanan anonim bir UUID ile tanımlandığından, talebinize bu UUID'yi (Oyun ayarlarından görünür) eklemeniz verinizi bulmamıza yardımcı olur.</p>
+<p>Cihaz ayarlarınızdan Android Reklam Kimliğinizi sıfırlayarak veya devre dışı bırakarak kişiselleştirilmiş reklamlardan vazgeçebilirsiniz.</p>
+
+<h2>8. İletişim</h2>
+<p>Gizlilikle ilgili her türlü soru ve talebiniz için:</p>
+<p>
+  <strong>ikikisilikordu</strong><br>
+  E-posta: <a href="mailto:2kisilikordu@gmail.com">2kisilikordu@gmail.com</a>
+</p>
+
+<h2>9. Bu Politikadaki Değişiklikler</h2>
+<p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikler aynı URL'de güncellenmiş "Son güncelleme" tarihiyle yayımlanır. Önemli değişiklikler, Oyun içinde veya mağaza sayfasında belirgin şekilde duyurulur.</p>
+</section>
+
+</body>
+</html>
